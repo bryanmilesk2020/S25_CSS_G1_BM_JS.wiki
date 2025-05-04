@@ -13,3 +13,7 @@ Snort is an open-source Intrusion Detection System. It uses a rule-based system 
  - Sign up/subscribe for a Snort account to pull in latest Snort rules
  - Open up terminal 
  - Go to https://github.com/MyDFIR/snort3-install-guide/blob/main/Snort3-Instructions.docx , click on code, and then click on 'View Raw.' This has the necessary steps to installing the pre-requisites for Snort. You can copy and paste each command line-by-line
+
+## Wireshark
+### What is Wireshark?
+Wireshark is an open-source packet analyzer. It captures, displays, and analyzes network traffic in real time. With Wireshark, users can receive detail information of certain packets.
