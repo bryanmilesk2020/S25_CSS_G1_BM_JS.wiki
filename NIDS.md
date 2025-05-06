@@ -17,3 +17,10 @@ Snort is an open-source Intrusion Detection System. It uses a rule-based system 
 ## Wireshark
 ### What is Wireshark?
 Wireshark is an open-source packet analyzer. It captures, displays, and analyzes network traffic in real time. With Wireshark, users can receive detail information of certain packets.
+Wireshark is not an IDS but instead can support network security and other IDS by: 
+ -giving detailed information 
+
+the latest version available is Wireshark 4.4.6
+https://www.wireshark.org/
+
+##VirturalBox 
