@@ -16,11 +16,22 @@ Snort is an open-source Intrusion Detection System. It uses a rule-based system 
 
 ## Wireshark
 ### What is Wireshark?
-Wireshark is an open-source packet analyzer. It captures, displays, and analyzes network traffic in real time. With Wireshark, users can receive detail information of certain packets.
-Wireshark is not an IDS but instead can support network security and other IDS by: 
- -giving detailed information 
+Wireshark is an open-source packet analyzer that can display information about network packets. 
+It captures, displays, and analyzes network traffic. With Wireshark, users can receive detailed information of capture packets.
+### Wireshark Uses
+Wireshark is a supporting tool for network security and other IDS by: 
+ -Provide detailed information on single or groups of packets.
+ -Filtering data.
+ -Monitoring live network traffic.
+ -Highlights groups of packets.
 
-the latest version available is Wireshark 4.4.6
+This project uses Wireshark version 4.4.6
 https://www.wireshark.org/
 
-##VirturalBox 
+## Oracle VirtualBox
+A virtualization software capable of emulating Operating Systems onto a host computer. 
+### Purpose of using VirtualBox
+VirtualBox is capable of running multiple virtual machines and can create screenshots or checkpoints which save everything within the machine, if needed to return to an earlier point in time.
+
+This project uses VirtualBox version 7.0.6
+https://www.virtualbox.org/wiki/Downloads
