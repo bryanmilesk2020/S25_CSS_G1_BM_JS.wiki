@@ -18,7 +18,7 @@ Snort is an open-source Intrusion Detection System. It uses a rule-based system 
 ### What is Wireshark?
 Wireshark is an open-source packet analyzer that can display information about network packets. 
 It captures, displays, and analyzes network traffic. With Wireshark, users can receive detailed information of capture packets.
-### Wireshark Uses
+### What can you do with Wireshark?
 Wireshark is a supporting tool for network security and other IDS by: 
  -Provide detailed information on single or groups of packets.
  -Filtering data.
