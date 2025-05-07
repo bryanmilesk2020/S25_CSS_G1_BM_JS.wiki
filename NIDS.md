@@ -29,6 +29,7 @@ This project uses Wireshark version 4.4.6
 https://www.wireshark.org/
 
 ## Oracle VirtualBox
+### What is Oracle VirtualBox
 A virtualization software capable of emulating Operating Systems onto a host computer. 
 ### Purpose of using VirtualBox
 VirtualBox is capable of running multiple virtual machines and can create screenshots or checkpoints which save everything within the machine, if needed to return to an earlier point in time.
