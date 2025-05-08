@@ -13,28 +13,34 @@ Snort is an open-source Intrusion Detection System. It uses a rule-based system 
  - Sign up/subscribe for a Snort account to pull in latest Snort rules
  - Open up terminal 
  - Go to https://github.com/MyDFIR/snort3-install-guide/blob/main/Snort3-Instructions.docx , click on code, and then click on 'View Raw.' This has the necessary steps to installing the pre-requisites for Snort. You can copy and paste each command line-by-line
+ - Create a Snort account: Go to [snort.org](https://www.snort.org/), register, and get your Oinkcode (used to download rules).
 
 ### Configuration
  - Instructions entailed in snort-rules-setup.txt - sets up rules from pulledpork3
- - (in bash terminal) sudo nano /usr/local/etc/pulledpork3/pulledpork.conf
- - #change 'registered_ruleset = false' to equal true
- -  go to snort.org (need to have already sign up with an account) 
- -  find oinkcode 
- -  copy and passte oinkcode into pulledpork.conf
- - comment out blocklist_path variable if you don't plan to need it
- - comment out snort_path
- - comment out local_rules
- - (in bash terminal) sudo /usr/local/bin/pulledpork3/pulledpork.py -c /usr/local/etc/pulledpork3/pulledpork.conf
- - (in bash terminal) cd /usr/local/etc
- - (in bash terminal) sudo mkdir so_rules
- - go to snort.org, go to snort3 page and click on oinkcode documentation, scroll to find all the rules files they should be tar files. Look at latest one and copy the version number
- - (in bash terminal) sudo nano /usr/local/bin/pulledpork3/pulledpork.py
- -  paste version number to replace '<version>' in the RULESET_URL_SNORT_REGISTERED variable
- - (in bash terminal) sudo /usr/local/bin/pulledpork3/pulledpork.py -c /usr/local/etc/pulledpork3/pulledpork.conf 
+ 1. Edit PulledPork3 Config:
+      - sudo nano /usr/local/etc/pulledpork3/pulledpork.conf
+      - set: registered_ruleset = true
+        oinkcode = YOUR_OINKCODE_HERE
+      - Comment out the following lines if not used: blocklist_path
+                                                     snort_path
+                                                     local_rules
+ 2. Update Rule Version  
+      - Open: sudo nano /usr/local/bin/pulledpork3/pulledpork.py
+      - Replace this line: RULESET_URL_SNORT_REGISTERED = '' with RULESET_URL_SNORT_REGISTERED = 'VRT version number here'
+ 3. Run PulledPork3
+      -  sudo /usr/local/bin/pulledpork3/pulledpork.py -c /usr/local/etc/pulledpork3/pulledpork.conf
+ 4. Create necessary directories  
+      - cd /usr/local/etc
+        sudo mkdir so_rules
+
 
 ### Testing Snort IDS
  - Instructions entailed in test.sh
- - Run test.sh, output should be snort3 detecting malware 
+ - Launch snort: sudo snort -c /usr/local/etc/snort/snort.lua -i eth0 -A alert_fast  (replace eth0 with your own monitored network interface)
+ - Run test.sh: chmod +x test.sh
+                ./test.sh
+ - If everything is working, you should see alerts generated in: /usr/local/var/log/snort/alert_fast.txt
+
 
 ## Wireshark
 ### What is Wireshark?
