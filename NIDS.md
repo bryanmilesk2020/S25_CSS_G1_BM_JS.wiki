@@ -14,6 +14,28 @@ Snort is an open-source Intrusion Detection System. It uses a rule-based system 
  - Open up terminal 
  - Go to https://github.com/MyDFIR/snort3-install-guide/blob/main/Snort3-Instructions.docx , click on code, and then click on 'View Raw.' This has the necessary steps to installing the pre-requisites for Snort. You can copy and paste each command line-by-line
 
+### Configuration
+ - Instructions entailed in snort-rules-setup.txt - sets up rules from pulledpork3
+ - (in bash terminal) sudo nano /usr/local/etc/pulledpork3/pulledpork.conf
+ - #change 'registered_ruleset = false' to equal true
+ -  go to snort.org (need to have already sign up with an account) 
+ -  find oinkcode 
+ -  copy and passte oinkcode into pulledpork.conf
+ - comment out blocklist_path variable if you don't plan to need it
+ - comment out snort_path
+ - comment out local_rules
+ - (in bash terminal) sudo /usr/local/bin/pulledpork3/pulledpork.py -c /usr/local/etc/pulledpork3/pulledpork.conf
+ - (in bash terminal) cd /usr/local/etc
+ - (in bash terminal) sudo mkdir so_rules
+ - go to snort.org, go to snort3 page and click on oinkcode documentation, scroll to find all the rules files they should be tar files. Look at latest one and copy the version number
+ - (in bash terminal) sudo nano /usr/local/bin/pulledpork3/pulledpork.py
+ -  paste version number to replace '<version>' in the RULESET_URL_SNORT_REGISTERED variable
+ - (in bash terminal) sudo /usr/local/bin/pulledpork3/pulledpork.py -c /usr/local/etc/pulledpork3/pulledpork.conf 
+
+### Testing Snort IDS
+ - Instructions entailed in test.sh
+ - Run test.sh, output should be snort3 detecting malware 
+
 ## Wireshark
 ### What is Wireshark?
 Wireshark is an open-source packet analyzer that can display information about network packets. 
