@@ -62,5 +62,13 @@ A virtualization software capable of emulating Operating Systems onto a host com
 ### Purpose of using VirtualBox
 VirtualBox is capable of running multiple virtual machines and can create screenshots or checkpoints which save everything within the machine, if needed to return to an earlier point in time.
 
+### System requirement
+Requirements: ​​
+
+- CPU supports virtualization​​
+- Minimum of 8 GB of physical memory (16 GB recommended). ​​
+- 80 GB of disk space. ​​
+- Compatible with Windows 8, 8.1, 10, Linux and MAC 10.15,11,12. ​
+
 This project uses VirtualBox version 7.0.6
 https://www.virtualbox.org/wiki/Downloads
